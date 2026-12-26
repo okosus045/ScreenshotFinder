@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "screenshotfinder-local"
+version = "0.1.0"
+description = "Local opt-in filename and OCR screenshot search, in-memory index only."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.4,<14"]
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+screenshotfinder = "screenshotfinder:main"
+
+[project.gui-scripts]
+screenshotfinder-gui = "screenshotfinder_gui:launch"
+
+[tool.setuptools]
+py-modules = ["screenshotfinder", "screenshotfinder_gui"]
